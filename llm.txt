@@ -12,7 +12,7 @@
 
 [contact]
  address: Fortis Hospital - Plot No: 2, Tumkur Rd, Goraguntepalya, Yeshwanthpur, Bengaluru, Karnataka 560022
- phone: +91 9663555160
+ phone: +91 6366231717
  email: prasannakumargs5@gmail.com
  hours: Consult hospital/clinic for current appointment timings
 
