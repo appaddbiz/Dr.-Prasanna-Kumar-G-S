@@ -15839,6 +15839,27 @@ span.select2-selection.select2-selection--single:focus {
   }
 }
 
+/* Google review cards: equal height, long reviews scroll inside the card */
+.review-card .media-body {
+  padding-right: 54px;
+}
+
+.review-card .box-title {
+  font-size: clamp(20px, 5vw, 28px);
+}
+
+.review-card .box-text {
+  height: 150px;
+  margin-right: 9%;
+  padding-right: 12px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-size: 18px;
+  line-height: 25px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--theme-color) #e6e6e6;
+}
+
 .testi-grid.style2:before {
   -webkit-mask-image: url('data:image/svg+xml,<svg width="649" height="370" viewBox="0 0 649 370" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M648.5 4.85994e-07V260.053C648.5 277.726 634.173 292.053 616.5 292.053H614.159C588.33 292.053 567.391 312.992 567.391 338.821C567.391 356.041 553.432 370 536.212 370H0.5L0.500004 0L648.5 4.85994e-07Z" fill="white"/></svg>');
   mask-image: url('data:image/svg+xml,<svg width="649" height="370" viewBox="0 0 649 370" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M648.5 4.85994e-07V260.053C648.5 277.726 634.173 292.053 616.5 292.053H614.159C588.33 292.053 567.391 312.992 567.391 338.821C567.391 356.041 553.432 370 536.212 370H0.5L0.500004 0L648.5 4.85994e-07Z" fill="white"/></svg>');
