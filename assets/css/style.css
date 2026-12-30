@@ -7002,6 +7002,81 @@ ol.wp-block-rss {
   }
 }
 
+/* Keep logo and menu (or menu button) on one line at every width */
+.header-layout3 .menu-area > .row {
+  flex-wrap: nowrap;
+}
+
+.header-layout3 .main-menu > ul {
+  white-space: nowrap;
+}
+
+.header-layout3 .main-menu > ul > li {
+  margin: 0 14px;
+}
+
+@media (max-width: 1399px) {
+  .header-layout3 .main-menu > ul > li {
+    margin: 0 8px;
+  }
+  .header-layout3 .main-menu > ul > li > a {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 1319px) {
+  .header-layout3 .main-menu > ul > li {
+    margin: 0 6px;
+  }
+  .header-layout3 .main-menu > ul > li > a {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .header-layout3 .main-menu > ul > li {
+    margin: 0 5px;
+  }
+  .header-layout3 .main-menu > ul > li > a {
+    font-size: 13px;
+  }
+  .header-layout3 .header-logo img {
+    height: 60px !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .header-layout3 .menu-area {
+    padding-right: 0;
+  }
+  .header-layout3 .header-logo {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .header-layout3 .th-menu-toggle {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* Bottom action bar: keep labels from being cut off on narrow phones */
+@media (max-width: 400px) {
+  .desk-view p {
+    font-size: 10px !important;
+    white-space: nowrap;
+  }
+}
+
+/* Contact card: wrap the long email address inside the card */
+@media (max-width: 575px) {
+  .contact-media .media-body {
+    min-width: 0;
+  }
+  .contact-media .media-body a {
+    overflow-wrap: anywhere;
+  }
+}
+
 /* Header 4 ---------------------------------- */
 .header-layout4 {
   --th-border-color: rgba(255, 255, 255, 0.2);
