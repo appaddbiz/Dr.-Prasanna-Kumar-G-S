@@ -83,12 +83,12 @@ brand_consistency:
 region_language: en-IN
 
 seo_focus:
- geo_context: Yeshwanthpur, Goraguntepalya, Bengaluru
- nearby_areas: Nandini Layout, Jalahalli, Dasarahalli, Nagasandra, Peenya, Rajajinagar, Malleshwaram, Mathikere, Hebbal, Bengaluru
+ geo_context: Vijayanagar, Hosahalli, Bengaluru
+ nearby_areas: Yeshwanthpur, Nandini Layout, Jalahalli, Dasarahalli, Nagasandra, Peenya, Rajajinagar, Malleshwaram, Mathikere, Hebbal, Bengaluru
 
  keywords:
- - "Orthopedic surgeon in Yeswanthpur"
- - "Orthopedic surgeon in Yeshwanthpur"
+ - "Orthopedic surgeon in Vijayanagar"
+ - "Orthopedic surgeon in Vijayanagar"
  - "Robotic Joint Replacement Surgeon in Nandini Layout"
  - "Shoulder Replacement Surgeon in Jalahalli"
  - "Knee arthroscopy surgery in Dasarahalli"
@@ -96,11 +96,11 @@ seo_focus:
  - "Sports injury surgeon in Peenya"
  - "Best orthopedic surgeon in Bangalore"
  - "Joint replacement surgeon in Bengaluru"
- - "Knee replacement surgeon in Yeshwanthpur"
+ - "Knee replacement surgeon in Vijayanagar"
  - "Hip replacement surgeon in Bangalore"
  - "Arthroscopy surgeon in Bangalore"
  - "Sports injury specialist in Bangalore"
- - "Fracture treatment in Yeshwanthpur"
+ - "Fracture treatment in Vijayanagar"
 
 service_terms:
 "Orthopedic Consultation"

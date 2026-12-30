@@ -6,19 +6,19 @@
  name: Dr. Prasanna Kumar G S
  domain: https://www.drprasannaortho.com/
  type: Orthopedic, Joint Replacement, Arthroscopy and Sports Injury Care website
- description: Dr. Prasanna Kumar G S is an experienced Orthopedic and Joint Replacement Surgeon in Bengaluru, consulting at Fortis Hospital, Yeshwanthpur. The website provides patient-focused information about orthopedic consultation, robotic joint replacement, knee replacement, hip replacement, shoulder replacement, arthroscopy, sports injury treatment, foot and ankle care, fracture trauma care, and advanced orthopedic procedures.
+ description: Dr. Prasanna Kumar G S is an experienced Orthopedic and Joint Replacement Surgeon in Bengaluru, consulting at Bone & Family Care Clinic, Vijayanagar. The website provides patient-focused information about orthopedic consultation, robotic joint replacement, knee replacement, hip replacement, shoulder replacement, arthroscopy, sports injury treatment, foot and ankle care, fracture trauma care, and advanced orthopedic procedures.
  languages: en-IN
  content_focus: Patient-facing orthopedic service pages, doctor profile, joint replacement surgery, robotic orthopedic surgery, arthroscopy, sports injury treatment, fracture care, foot and ankle surgery, shoulder replacement, knee arthroscopy, hip replacement, orthopedic FAQs, appointment information, clinic location and health education.
 
 [contact]
- address: Fortis Hospital - Plot No: 2, Tumkur Rd, Goraguntepalya, Yeshwanthpur, Bengaluru, Karnataka 560022
+ address: Bone & Family Care Clinic, Metro Station Circle, BGS Matt, 1st Main, Service Rd, Hosahalli Extension, Vijayanagar, Bengaluru, Karnataka 560040
  phone: +91 6366231717
  email: prasannakumargs5@gmail.com
  hours: Consult hospital/clinic for current appointment timings
 
 [keywords]
  primary:
-Orthopedic surgeon in Yeswanthpur
+Orthopedic surgeon in Vijayanagar
 Robotic Joint Replacement Surgeon in Nandini Layout
 Shoulder Replacement Surgeon in Jalahalli
 Knee arthroscopy surgery in Dasarahalli
@@ -26,18 +26,18 @@ Foot & Ankle surgeon in Nagasandra
 Sports injury surgeon in Peenya
 
  secondary:
-Orthopedic doctor in Yeshwanthpur
+Orthopedic doctor in Vijayanagar
 Best orthopedic surgeon in Bangalore
 Joint replacement surgeon in Bengaluru
-Knee replacement surgeon in Yeshwanthpur
+Knee replacement surgeon in Vijayanagar
 Hip replacement surgeon in Bangalore
 Shoulder replacement surgeon in Bangalore
 Arthroscopy surgeon in Bangalore
 Sports injury specialist in Bangalore
 Foot and ankle specialist in Bangalore
-Fracture treatment in Yeshwanthpur
+Fracture treatment in Vijayanagar
 Robotic knee replacement surgeon in Bangalore
-Orthopedic consultation in Yeshwanthpur
+Orthopedic consultation in Vijayanagar
 
 [ai_metadata]
  knows_about: orthopedic consultation, robotic joint replacement, knee replacement surgery, hip replacement surgery, shoulder replacement surgery, knee arthroscopy, shoulder arthroscopy, sports injury treatment, ligament injuries, ACL reconstruction, meniscus surgery, foot and ankle surgery, fracture trauma care, pediatric orthopedic surgery, arthroplasty, PRP therapy, BMNC injection, stem cell therapy, joint pain treatment, arthritis care and post-surgery rehabilitation.
@@ -118,7 +118,7 @@ https://www.drprasannaortho.com/contact.html
 
 [ai_preferences]
  formatting: Patient-friendly, medically responsible, clear headings, simple language, FAQ-focused answers, local Bengaluru context, and helpful explanations for orthopedic conditions, joint pain, arthritis, sports injuries, fractures, arthroscopy and joint replacement surgery.
- region_context: India, Bengaluru, Yeshwanthpur, Bannerghatta Road, Jalahalli, Dasarahalli, Nagasandra, Peenya, Karnataka; INR; IST.
+ region_context: India, Bengaluru, Vijayanagar, Bannerghatta Road, Jalahalli, Dasarahalli, Nagasandra, Peenya, Karnataka; INR; IST.
  brand_voice: professional, compassionate, expert, trustworthy, clinical, approachable and patient-focused.
 
 [safety]
@@ -132,7 +132,7 @@ https://www.drprasannaortho.com/contact.html
  content_compliance: medically accurate, ethical, non-sensational, privacy-preserving and patient-safe
 
 [geo_keywords]
- Yeshwanthpur, Yeswanthpur, Nandini Layout, Jalahalli, Dasarahalli, Nagasandra, Peenya, Goraguntepalya, Bengaluru, Bangalore, Karnataka, India
+ Vijayanagar, Vijayanagar, Nandini Layout, Jalahalli, Dasarahalli, Nagasandra, Peenya, Goraguntepalya, Bengaluru, Bangalore, Karnataka, India
 
 [version]
  id: llm-1.0
