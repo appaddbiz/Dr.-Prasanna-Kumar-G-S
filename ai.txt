@@ -83,7 +83,7 @@ brand_consistency:
 region_language: en-IN
 
 seo_focus:
- geo_context: Vijayanagar, Hosahalli, Bengaluru
+ geo_context: Vijayanagar, Hosahalli, Yeshwanthpur, Bengaluru
  nearby_areas: Yeshwanthpur, Nandini Layout, Jalahalli, Dasarahalli, Nagasandra, Peenya, Rajajinagar, Malleshwaram, Mathikere, Hebbal, Bengaluru
 
  keywords:
